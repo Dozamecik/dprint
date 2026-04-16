@@ -40,7 +40,7 @@ similar = { version = "=2.7.0", features = ["inline"] }
 sysinfo = { version = "=0.35.1", features = ["system"], default-features = false }
 text-size = "=1.1.1"
 thiserror = "=2.0.12"
-tokio = { version = "=1.37.0", features = ["rt", "time", "macros", "rt-multi-thread", "io-std"] }
+tokio = { version = "=1.38.2", features = ["rt", "time", "macros", "rt-multi-thread", "io-std"] }
 tokio-util = { version = "=0.7.11" }
 tower-lsp = "=0.20.0"
 twox-hash = "=2.1.0"
